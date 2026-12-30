@@ -163,22 +163,6 @@ Visit **[sahava-expenses.web.app](https://sahava-expenses.web.app)** on any lapt
 
 </details>
 
-<details>
-<summary><b>Full Screen Gallery (15 Mobile &amp; Web Captures)</b></summary>
-<br />
-
-| Mobile (`390×844`) | Web / Desktop (`1280×800`) |
-| --- | --- |
-| [Mobile Landing](./docs/screenshots/mobile-landing.png) | [Web Landing](./docs/screenshots/landing.png) |
-| [Mobile Sign In](./docs/screenshots/mobile-login.png) | [Web Sign In](./docs/screenshots/login.png) |
-| [Mobile Groups Home](./docs/screenshots/mobile-groups.png) | [Web Groups Home](./docs/screenshots/groups-home.png) |
-| [Mobile Group Dashboard](./docs/screenshots/mobile-group.png) | [Web Create Group](./docs/screenshots/create-group.png) |
-| [Mobile Quick Add Expense](./docs/screenshots/mobile-add-expense.png) | [Web Group Overview](./docs/screenshots/group-overview.png) |
-| [Mobile By Use Wizard](./docs/screenshots/mobile-by-use.png) | [Web Add Expense (Simple)](./docs/screenshots/add-expense-simple.png) |
-| [Mobile Settle Up](./docs/screenshots/mobile-settle.png) | [Web By Use Wizard](./docs/screenshots/add-expense-by-use.png) |
-| — | [Web Settle Up](./docs/screenshots/settle-up.png) |
-
-</details>
 
 ---
 
